@@ -45,7 +45,3 @@ A versão mantém a chave `projetoGamerData` para aproveitar os dados já salvos
 - JavaScript sem framework
 - `localStorage` e `FileReader` para persistência e backup
 - Imagens externas da Steam e Wikipédia para capas
-
-## Observação sobre a entrega da DIO
-
-Este pacote contém um protótipo web navegável, com visualização em grade e lista e interações funcionais. Caso a avaliação exija literalmente um link de protótipo do Figma, as telas ainda precisarão ser reproduzidas e conectadas nessa ferramenta.
