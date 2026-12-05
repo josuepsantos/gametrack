@@ -1,186 +1,658 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meu espaço — Biblioteca de jogos</title>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Meu espaço — Biblioteca de jogos</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+    <script src="app-features.js" defer></script>
+    <script src="app-themes.js" defer></script>
+    <script src="app-images.js" defer></script>
+    <script src="app-intro.js" defer></script>
+  </head>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script><script src="app-features.js" defer></script><script src="app-themes.js" defer></script><script src="app-images.js" defer></script><script src="app-intro.js" defer></script></head><body>
-<!-- Tela de entrada cinematográfica do GameTrack -->
-<section class="gt-intro" id="gt-intro" aria-label="Tela inicial do GameTrack">
-  <div class="gt-intro-wall" aria-hidden="true">
-    <div class="gt-wall-column gt-wall-up" style="--wall-speed:42s;--wall-shift:0s">
-      <div class="gt-wall-track">
-        <div class="gt-wall-set">
-          <figure class="gt-poster" data-title="Hades"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1145360/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Red Dead Redemption 2"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1174180/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Stray"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1332010/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="A Plague Tale: Innocence"><img src="https://cdn.akamai.steamstatic.com/steam/apps/752590/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
+  <body>
+    <!-- Tela de entrada cinematográfica do GameTrack -->
+    <section
+      class="gt-intro"
+      id="gt-intro"
+      aria-label="Tela inicial do GameTrack"
+    >
+      <div class="gt-intro-wall" aria-hidden="true">
+        <div
+          class="gt-wall-column gt-wall-up"
+          style="--wall-speed: 42s; --wall-shift: 0s"
+        >
+          <div class="gt-wall-track">
+            <div class="gt-wall-set">
+              <figure class="gt-poster" data-title="Hades">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1145360/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Red Dead Redemption 2">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1174180/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Stray">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1332010/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="A Plague Tale: Innocence">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/752590/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+            <div class="gt-wall-set" aria-hidden="true">
+              <figure class="gt-poster" data-title="Hades">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1145360/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Red Dead Redemption 2">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1174180/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Stray">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1332010/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="A Plague Tale: Innocence">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/752590/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+          </div>
         </div>
-        <div class="gt-wall-set" aria-hidden="true">
-          <figure class="gt-poster" data-title="Hades"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1145360/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Red Dead Redemption 2"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1174180/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Stray"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1332010/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="A Plague Tale: Innocence"><img src="https://cdn.akamai.steamstatic.com/steam/apps/752590/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
+        <div
+          class="gt-wall-column gt-wall-down"
+          style="--wall-speed: 48s; --wall-shift: -11s"
+        >
+          <div class="gt-wall-track">
+            <div class="gt-wall-set">
+              <figure class="gt-poster" data-title="The Last of Us Part I">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1888930/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="The Witcher 3">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/292030/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="God of War">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1593500/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Little Nightmares II">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/860510/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+            <div class="gt-wall-set" aria-hidden="true">
+              <figure class="gt-poster" data-title="The Last of Us Part I">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1888930/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="The Witcher 3">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/292030/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="God of War">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1593500/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Little Nightmares II">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/860510/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div
+          class="gt-wall-column gt-wall-up"
+          style="--wall-speed: 45s; --wall-shift: -19s"
+        >
+          <div class="gt-wall-track">
+            <div class="gt-wall-set">
+              <figure class="gt-poster" data-title="Resident Evil 4">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/2050650/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Black Myth: Wukong">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/2358720/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Horizon Zero Dawn">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1151640/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="No Man's Sky">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/275850/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+            <div class="gt-wall-set" aria-hidden="true">
+              <figure class="gt-poster" data-title="Resident Evil 4">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/2050650/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Black Myth: Wukong">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/2358720/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Horizon Zero Dawn">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1151640/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="No Man's Sky">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/275850/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div
+          class="gt-wall-column gt-wall-down"
+          style="--wall-speed: 51s; --wall-shift: -7s"
+        >
+          <div class="gt-wall-track">
+            <div class="gt-wall-set">
+              <figure
+                class="gt-poster"
+                data-title="Clair Obscur: Expedition 33"
+              >
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1903340/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Death Stranding">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1850570/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="SOMA">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/282140/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Ghost of Tsushima">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/2215430/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+            <div class="gt-wall-set" aria-hidden="true">
+              <figure
+                class="gt-poster"
+                data-title="Clair Obscur: Expedition 33"
+              >
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1903340/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Death Stranding">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1850570/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="SOMA">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/282140/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Ghost of Tsushima">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/2215430/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div
+          class="gt-wall-column gt-wall-up"
+          style="--wall-speed: 47s; --wall-shift: -23s"
+        >
+          <div class="gt-wall-track">
+            <div class="gt-wall-set">
+              <figure class="gt-poster" data-title="Cyberpunk 2077">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1091500/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Baldur's Gate 3">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1086940/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Elden Ring">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="The Alters">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1601570/library_600x900.jpg"
+                  data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/library_600x900.jpg"
+                  alt=""
+                  loading="eager"
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+            <div class="gt-wall-set" aria-hidden="true">
+              <figure class="gt-poster" data-title="Cyberpunk 2077">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1091500/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Baldur's Gate 3">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1086940/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="Elden Ring">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+              <figure class="gt-poster" data-title="The Alters">
+                <img
+                  src="https://cdn.akamai.steamstatic.com/steam/apps/1601570/library_600x900.jpg"
+                  alt=""
+                  onerror="gtIntroImageFallback(this)"
+                />
+              </figure>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="gt-wall-column gt-wall-down" style="--wall-speed:48s;--wall-shift:-11s">
-      <div class="gt-wall-track">
-        <div class="gt-wall-set">
-          <figure class="gt-poster" data-title="The Last of Us Part I"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1888930/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="The Witcher 3"><img src="https://cdn.akamai.steamstatic.com/steam/apps/292030/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="God of War"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1593500/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Little Nightmares II"><img src="https://cdn.akamai.steamstatic.com/steam/apps/860510/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
+      <div class="gt-intro-shade" aria-hidden="true"></div>
+      <div class="gt-intro-content">
+        <div class="gt-intro-overline">SUA BIBLIOTECA DE JOGOS</div>
+        <h1>GAMETRACK</h1>
+        <p>Organize suas próximas aventuras.</p>
+        <button class="gt-enter-button" type="button" onclick="enterProject()">
+          <span>Entrar</span
+          ><span class="gt-enter-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+      <div class="gt-intro-footer">
+        <span>JOGUE NO SEU RITMO</span><span class="gt-intro-line"></span
+        ><span>DESCUBRA SUA PRÓXIMA AVENTURA</span>
+      </div>
+    </section>
+    <div class="workspace" id="workspace">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M7.2 9.1h9.6a3.4 3.4 0 0 1 3.3 2.7l.8 3.5a2 2 0 0 1-3.2 2l-2.1-1.7H8.4l-2.1 1.7a2 2 0 0 1-3.2-2l.8-3.5a3.4 3.4 0 0 1 3.3-2.7Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M8 11.5v3M6.5 13h3M15.8 12.2h.01M18 14.2h.01"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          <div>
+            <strong>Meu espaço</strong
+            ><small>Jogos, histórias e progresso</small>
+          </div>
         </div>
-        <div class="gt-wall-set" aria-hidden="true">
-          <figure class="gt-poster" data-title="The Last of Us Part I"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1888930/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="The Witcher 3"><img src="https://cdn.akamai.steamstatic.com/steam/apps/292030/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="God of War"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1593500/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Little Nightmares II"><img src="https://cdn.akamai.steamstatic.com/steam/apps/860510/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
+        <div class="sidebar-label">Navegação</div>
+        <nav class="side-nav" aria-label="Navegação principal">
+          <button
+            class="nav-item active"
+            data-page="dashboard"
+            onclick="navigateTo('dashboard')"
+          >
+            <span class="nav-icon">▦</span><span>Início</span>
+          </button>
+          <button
+            class="nav-item"
+            data-page="library"
+            onclick="navigateTo('library')"
+          >
+            <span class="nav-icon">▤</span><span>Biblioteca</span
+            ><span class="nav-count" id="nav-library-count">38</span>
+          </button>
+          <button
+            class="nav-item"
+            data-page="backlog"
+            onclick="navigateTo('backlog')"
+          >
+            <span class="nav-icon">◷</span><span>Minha fila</span
+            ><span class="nav-count" id="nav-backlog-count">37</span>
+          </button>
+          <button
+            class="nav-item"
+            data-page="discover"
+            onclick="navigateTo('discover')"
+          >
+            <span class="nav-icon">✦</span><span>Descobrir jogos</span>
+          </button>
+          <button
+            class="nav-item"
+            data-page="stats"
+            onclick="navigateTo('stats')"
+          >
+            <span class="nav-icon">▥</span><span>Estatísticas</span>
+          </button>
+          <button
+            class="nav-item"
+            data-page="activity"
+            onclick="navigateTo('activity')"
+          >
+            <span class="nav-icon">◷</span><span>Histórico</span
+            ><span class="nav-count" id="nav-session-count">0</span>
+          </button>
+          <button
+            class="nav-item"
+            data-page="profile"
+            onclick="navigateTo('profile')"
+          >
+            <span class="nav-icon">◉</span><span>Perfil gamer</span>
+          </button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-tip">
+            <span class="tip-icon">✦</span
+            ><strong>Seu espaço, suas regras</strong>
+            <p>Organize seus jogos no seu ritmo.</p>
+          </div>
+          <div class="storage-note">
+            <span class="storage-dot"></span> Seus dados ficam neste dispositivo
+          </div>
         </div>
+      </aside>
+      <div class="workspace-inner">
+        <header class="workspace-top">
+          <div class="top-heading">
+            <div class="brand-kicker" id="page-kicker">
+              SEUS JOGOS, DO SEU JEITO
+            </div>
+            <h1 id="page-title">Início</h1>
+            <p id="page-description">
+              Escolha o que jogar e acompanhe seu progresso.
+            </p>
+          </div>
+          <div class="top-right">
+            <select
+              id="theme-select"
+              class="control theme-control"
+              aria-label="Modo de aparência"
+              title="Modo de aparência"
+              onchange="setGameTheme(this.value)"
+            >
+              <option value="auto">Automático</option>
+              <option value="light">Claro · Editorial Paper</option>
+              <option value="day">Diurno · Warm Daylight</option>
+              <option value="night">Noturno · Dark Editorial</option></select
+            ><label class="search-wrap"
+              ><span>⌕</span
+              ><input
+                id="search"
+                class="search"
+                placeholder="Buscar jogo na biblioteca..."
+                oninput="searchGames()" /></label
+            ><button class="control primary" onclick="addGame()">
+              ＋ <span>Adicionar jogo</span>
+            </button>
+            <div class="backup-menu">
+              <button
+                class="control icon-control"
+                title="Exportar biblioteca"
+                aria-label="Exportar biblioteca"
+                onclick="exportLibrary()"
+              >
+                ⇩</button
+              ><button
+                class="control icon-control"
+                title="Importar biblioteca"
+                aria-label="Importar biblioteca"
+                onclick="document.getElementById('import-file').click()"
+              >
+                ⇧</button
+              ><input
+                id="import-file"
+                type="file"
+                accept="application/json,.json"
+                hidden
+                onchange="importLibrary(event)"
+              />
+            </div>
+          </div>
+        </header>
+        <section id="dashboard-view" class="page-view active"></section>
+        <section id="library-view" class="page-view">
+          <div class="section-heading">
+            <div>
+              <div class="brand-kicker">COLEÇÃO PESSOAL</div>
+              <h2>Minha biblioteca</h2>
+              <p id="count">38 títulos na biblioteca</p>
+            </div>
+            <div class="library-tools">
+              <div
+                class="view-switch"
+                role="group"
+                aria-label="Modo de visualização"
+              >
+                <button
+                  id="grid-view-btn"
+                  class="view-btn active"
+                  onclick="setLibraryLayout('grid')"
+                  title="Visualizar em grade"
+                >
+                  ▦</button
+                ><button
+                  id="list-view-btn"
+                  class="view-btn"
+                  onclick="setLibraryLayout('list')"
+                  title="Visualizar em lista"
+                >
+                  ☷
+                </button>
+              </div>
+              <select
+                id="sort-library"
+                class="select-control"
+                onchange="renderList()"
+              >
+                <option value="manual">Ordem personalizada</option>
+                <option value="az">Nome: A a Z</option>
+                <option value="za">Nome: Z a A</option>
+                <option value="short">Menor campanha</option>
+                <option value="long">Maior campanha</option>
+              </select>
+            </div>
+          </div>
+          <div class="filters">
+            <button class="filter active" onclick="setFilter('todos',this)">
+              Todos</button
+            ><button class="filter" onclick="setFilter('andamento',this)">
+              Em andamento</button
+            ><button class="filter" onclick="setFilter('nao',this)">
+              Não iniciados</button
+            ><button class="filter" onclick="setFilter('zerados',this)">
+              Zerados</button
+            ><button class="filter" onclick="setFilter('pausados',this)">
+              Pausados
+            </button>
+          </div>
+          <div class="library-toolbar">
+            <span id="library-results">38 jogos encontrados</span
+            ><span>Você pode reorganizar sua lista arrastando os jogos.</span>
+          </div>
+          <div class="gamelist" id="list"></div>
+          <div class="library-footer">
+            <span
+              >Os registros são salvos automaticamente neste dispositivo.</span
+            ><span id="library-total">38 jogos na coleção</span>
+          </div>
+        </section>
+        <section id="backlog-view" class="page-view"></section>
+        <section id="discover-view" class="page-view"></section>
+        <section id="stats-view" class="page-view"></section>
+        <section id="activity-view" class="page-view"></section>
+        <section id="profile-view" class="page-view"></section>
+        <section id="detail-view" class="detail-view">
+          <button class="back-button" onclick="showLibrary()">
+            ← Voltar para a biblioteca
+          </button>
+          <div class="panel detail">
+            <div id="detail"></div>
+          </div>
+        </section>
       </div>
     </div>
-    <div class="gt-wall-column gt-wall-up" style="--wall-speed:45s;--wall-shift:-19s">
-      <div class="gt-wall-track">
-        <div class="gt-wall-set">
-          <figure class="gt-poster" data-title="Resident Evil 4"><img src="https://cdn.akamai.steamstatic.com/steam/apps/2050650/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Black Myth: Wukong"><img src="https://cdn.akamai.steamstatic.com/steam/apps/2358720/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Horizon Zero Dawn"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1151640/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="No Man's Sky"><img src="https://cdn.akamai.steamstatic.com/steam/apps/275850/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-        </div>
-        <div class="gt-wall-set" aria-hidden="true">
-          <figure class="gt-poster" data-title="Resident Evil 4"><img src="https://cdn.akamai.steamstatic.com/steam/apps/2050650/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Black Myth: Wukong"><img src="https://cdn.akamai.steamstatic.com/steam/apps/2358720/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Horizon Zero Dawn"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1151640/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="No Man's Sky"><img src="https://cdn.akamai.steamstatic.com/steam/apps/275850/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-        </div>
-      </div>
-    </div>
-    <div class="gt-wall-column gt-wall-down" style="--wall-speed:51s;--wall-shift:-7s">
-      <div class="gt-wall-track">
-        <div class="gt-wall-set">
-          <figure class="gt-poster" data-title="Clair Obscur: Expedition 33"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1903340/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Death Stranding"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1850570/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="SOMA"><img src="https://cdn.akamai.steamstatic.com/steam/apps/282140/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Ghost of Tsushima"><img src="https://cdn.akamai.steamstatic.com/steam/apps/2215430/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-        </div>
-        <div class="gt-wall-set" aria-hidden="true">
-          <figure class="gt-poster" data-title="Clair Obscur: Expedition 33"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1903340/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Death Stranding"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1850570/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="SOMA"><img src="https://cdn.akamai.steamstatic.com/steam/apps/282140/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Ghost of Tsushima"><img src="https://cdn.akamai.steamstatic.com/steam/apps/2215430/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-        </div>
-      </div>
-    </div>
-    <div class="gt-wall-column gt-wall-up" style="--wall-speed:47s;--wall-shift:-23s">
-      <div class="gt-wall-track">
-        <div class="gt-wall-set">
-          <figure class="gt-poster" data-title="Cyberpunk 2077"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1091500/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Baldur's Gate 3"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1086940/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Elden Ring"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="The Alters"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1601570/library_600x900.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/library_600x900.jpg" alt="" loading="eager" onerror="gtIntroImageFallback(this)"></figure>
-        </div>
-        <div class="gt-wall-set" aria-hidden="true">
-          <figure class="gt-poster" data-title="Cyberpunk 2077"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1091500/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Baldur's Gate 3"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1086940/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="Elden Ring"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-          <figure class="gt-poster" data-title="The Alters"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1601570/library_600x900.jpg" alt="" onerror="gtIntroImageFallback(this)"></figure>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="gt-intro-shade" aria-hidden="true"></div>
-  <div class="gt-intro-content">
-    <div class="gt-intro-overline">SUA BIBLIOTECA DE JOGOS</div>
-    <h1>GAMETRACK</h1>
-    <p>Organize suas próximas aventuras.</p>
-    <button class="gt-enter-button" type="button" onclick="enterProject()">
-      <span>Entrar</span><span class="gt-enter-arrow" aria-hidden="true">↗</span>
-    </button>
-  </div>
-  <div class="gt-intro-footer"><span>JOGUE NO SEU RITMO</span><span class="gt-intro-line"></span><span>DESCUBRA SUA PRÓXIMA AVENTURA</span></div>
-</section>
-<div class="workspace" id="workspace">
- <aside class="sidebar">
-  <div class="sidebar-brand"><div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7.2 9.1h9.6a3.4 3.4 0 0 1 3.3 2.7l.8 3.5a2 2 0 0 1-3.2 2l-2.1-1.7H8.4l-2.1 1.7a2 2 0 0 1-3.2-2l.8-3.5a3.4 3.4 0 0 1 3.3-2.7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 11.5v3M6.5 13h3M15.8 12.2h.01M18 14.2h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><strong>Meu espaço</strong><small>Jogos, histórias e progresso</small></div></div>
-  <div class="sidebar-label">Navegação</div>
-  <nav class="side-nav" aria-label="Navegação principal">
-   <button class="nav-item active" data-page="dashboard" onclick="navigateTo('dashboard')"><span class="nav-icon">▦</span><span>Início</span></button>
-   <button class="nav-item" data-page="library" onclick="navigateTo('library')"><span class="nav-icon">▤</span><span>Biblioteca</span><span class="nav-count" id="nav-library-count">38</span></button>
-   <button class="nav-item" data-page="backlog" onclick="navigateTo('backlog')"><span class="nav-icon">◷</span><span>Minha fila</span><span class="nav-count" id="nav-backlog-count">37</span></button>
-   <button class="nav-item" data-page="discover" onclick="navigateTo('discover')"><span class="nav-icon">✦</span><span>Descobrir jogos</span></button>
-   <button class="nav-item" data-page="stats" onclick="navigateTo('stats')"><span class="nav-icon">▥</span><span>Estatísticas</span></button>
-   <button class="nav-item" data-page="activity" onclick="navigateTo('activity')"><span class="nav-icon">◷</span><span>Histórico</span><span class="nav-count" id="nav-session-count">0</span></button>
-   <button class="nav-item" data-page="profile" onclick="navigateTo('profile')"><span class="nav-icon">◉</span><span>Perfil gamer</span></button>
-  </nav>
-  <div class="sidebar-bottom">
-   <div class="sidebar-tip"><span class="tip-icon">✦</span><strong>Seu espaço, suas regras</strong><p>Organize seus jogos no seu ritmo.</p></div>
-   <div class="storage-note"><span class="storage-dot"></span> Seus dados ficam neste dispositivo</div>
-  </div>
- </aside>
- <div class="workspace-inner">
-  <header class="workspace-top">
-   <div class="top-heading"><div class="brand-kicker" id="page-kicker">SEUS JOGOS, DO SEU JEITO</div><h1 id="page-title">Início</h1><p id="page-description">Escolha o que jogar e acompanhe seu progresso.</p></div>
-   <div class="top-right"><select id="theme-select" class="control theme-control" aria-label="Modo de aparência" title="Modo de aparência" onchange="setGameTheme(this.value)"><option value="auto">Automático</option><option value="light">Claro · Editorial Paper</option><option value="day">Diurno · Warm Daylight</option><option value="night">Noturno · Dark Editorial</option></select><label class="search-wrap"><span>⌕</span><input id="search" class="search" placeholder="Buscar jogo na biblioteca..." oninput="searchGames()"></label><button class="control primary" onclick="addGame()">＋ <span>Adicionar jogo</span></button><div class="backup-menu"><button class="control icon-control" title="Exportar biblioteca" aria-label="Exportar biblioteca" onclick="exportLibrary()">⇩</button><button class="control icon-control" title="Importar biblioteca" aria-label="Importar biblioteca" onclick="document.getElementById('import-file').click()">⇧</button><input id="import-file" type="file" accept="application/json,.json" hidden onchange="importLibrary(event)"></div></div>
-  </header>
-  <section id="dashboard-view" class="page-view active"></section>
-  <section id="library-view" class="page-view">
-   <div class="section-heading"><div><div class="brand-kicker">COLEÇÃO PESSOAL</div><h2>Minha biblioteca</h2><p id="count">38 títulos na biblioteca</p></div><div class="library-tools"><div class="view-switch" role="group" aria-label="Modo de visualização"><button id="grid-view-btn" class="view-btn active" onclick="setLibraryLayout('grid')" title="Visualizar em grade">▦</button><button id="list-view-btn" class="view-btn" onclick="setLibraryLayout('list')" title="Visualizar em lista">☷</button></div><select id="sort-library" class="select-control" onchange="renderList()"><option value="manual">Ordem personalizada</option><option value="az">Nome: A a Z</option><option value="za">Nome: Z a A</option><option value="short">Menor campanha</option><option value="long">Maior campanha</option></select></div></div>
-   <div class="filters"><button class="filter active" onclick="setFilter('todos',this)">Todos</button><button class="filter" onclick="setFilter('andamento',this)">Em andamento</button><button class="filter" onclick="setFilter('nao',this)">Não iniciados</button><button class="filter" onclick="setFilter('zerados',this)">Zerados</button><button class="filter" onclick="setFilter('pausados',this)">Pausados</button></div>
-   <div class="library-toolbar"><span id="library-results">38 jogos encontrados</span><span>Você pode reorganizar sua lista arrastando os jogos.</span></div>
-   <div class="gamelist" id="list"></div>
-   <div class="library-footer"><span>Os registros são salvos automaticamente neste dispositivo.</span><span id="library-total">38 jogos na coleção</span></div>
-  </section>
-  <section id="backlog-view" class="page-view"></section>
-  <section id="discover-view" class="page-view"></section>
-  <section id="stats-view" class="page-view"></section>
-  <section id="activity-view" class="page-view"></section>
-  <section id="profile-view" class="page-view"></section>
-  <section id="detail-view" class="detail-view"><button class="back-button" onclick="showLibrary()">← Voltar para a biblioteca</button><div class="panel detail"><div id="detail"></div></div></section>
- </div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-</body></html>
+  </body>
+</html>
