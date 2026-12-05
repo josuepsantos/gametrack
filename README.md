@@ -1,47 +1,30 @@
-# GameTrack — sua biblioteca de jogos
+# GameTrack
 
-O GameTrack é um protótipo de plataforma para organizar uma coleção de jogos, planejar os próximos títulos e acompanhar o progresso de cada jornada.
+Biblioteca pessoal de jogos em HTML, CSS e JavaScript, sem framework ou dependências de instalação.
 
-## Atualização — capas corrigidas
+## Executar
 
-- Adiciona endereços diretos de imagem para **007 First Light**, **CONTROL Resonant** e **PRAGMATA**.
-- Para **PRAGMATA**, utiliza a capa vertical publicada no Wikimedia Commons, com atribuição a Capcom France e licença Creative Commons Atribuição 4.0 (CC BY 4.0).
-- Resolve as imagens pelo identificador da Steam e também pelo nome do jogo, evitando problemas de diferença entre maiúsculas e minúsculas.
-- Corrige o tratamento de imagens cujo erro ocorre antes da instalação do evento de falha.
-- Mantém a tentativa de fontes alternativas e o cartão com iniciais como último recurso.
-- Preserva a tela inicial cinematográfica, a transição do botão **Entrar** e as demais funcionalidades da versão 6.
+Para desenvolver localmente com consultas automáticas, instale Node.js se necessário, abra esta pasta no terminal e execute `node server.js`. Depois acesse `http://127.0.0.1:3000`. Isso é apenas para rodar uma cópia local; quem usa o endereço publicado no Vercel não precisa executar esse comando. No endereço local, as funções em `api/` consultam Steam e Metacritic. Também é possível abrir `index.html` direto, mas o navegador bloqueia essas consultas iniciadas por arquivos locais. A interface fica separada entre `index.html`, `styles.css` e arquivos JavaScript externos.
 
-As imagens de **007 First Light** e **CONTROL Resonant** usam artes publicadas nos servidores da loja Steam para os aplicativos 3768760 e 3669870. A capa de **PRAGMATA** vem de [Pragmata cover.jpg, no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pragmata_cover.jpg), extraída de um vídeo do canal oficial Capcom France e disponibilizada sob CC BY 4.0. As imagens são carregadas pela internet; por isso, precisam de conexão ativa.
+## O que está incluído
 
-## Funcionalidades
+- Painel inicial, biblioteca com busca e filtros, minha fila, descoberta de jogos da Steam, estatísticas, histórico e perfil gamer.
+- Progresso, sessões, metas, avaliação, edição dos dados, importação e exportação de backup JSON.
+- Preferências **Automático**, **Claro**, **Diurno** e **Noturno**, salvas no navegador. Automático segue `prefers-color-scheme` do dispositivo.
+- Registros do The Game Awards por edição, categoria e resultado, com fonte opcional e edição na ficha do jogo.
+- Capas, vídeos curtos da Steam na ficha do jogo e imagens de fallback quando não há trailer disponível.
 
-- **Início:** resumo da coleção, progresso, atalhos e jogos em andamento.
-- **Biblioteca:** pesquisa, filtros, visualização em grade ou lista e ficha individual de cada jogo.
-- **Quero jogar:** organização dos jogos ainda não iniciados, com prioridade e filtros.
-- **Estatísticas:** jogos concluídos, tempo registrado, gêneros e destaques pessoais.
-- **Histórico:** registro de sessões com data, duração, tipo e observações.
-- **Escolha de jogo:** sugestões com base no tempo disponível, gênero e plataforma.
-- **Metas pessoais:** acompanhamento de objetivos anuais e semanais.
-- **Backup:** exportação e importação dos registros em JSON.
+## Dados e privacidade
 
-## Como executar
+A aba “Descobrir jogos” consulta vitrines públicas da Steam e remove títulos que já estão na coleção. Ao adicionar por ali, o jogo entra na fila e recebe os dados disponíveis da loja. O cadastro manual consulta a página do Metacritic filtrada para PC para preencher a nota; a loja Steam fornece os outros dados disponíveis, como descrição e trailer. A duração da campanha e prêmios sem fonte confiável ficam como “a confirmar”. Trailers disponíveis podem tocar dentro da ficha; também é possível informar um link do YouTube.
 
-1. Abra `GameTrack-v6-corrigido.html` no Chrome, Edge ou outro navegador moderno.
-2. Na tela inicial, clique em **Entrar**.
-3. Use o menu lateral para navegar pela plataforma.
+A biblioteca continua usando `localStorage` na chave `projetoGamerData`; os dados existentes são preservados e ganham campos novos quando necessário. Preferência visual: `gametrackThemeV4`. Os registros e preferências permanecem neste navegador e dispositivo; use Exportar biblioteca para criar um backup JSON. Só é preciso exportar e importar se você mudar de uma cópia aberta em `file://` para uma cópia local em `http://127.0.0.1:3000`. Ao atualizar o site publicado no mesmo endereço Vercel que já usa, os dados desse endereço continuam no navegador e essa migração não é necessária.
 
-Não é necessário instalar dependências ou iniciar um servidor. Algumas capas são carregadas de fontes externas e precisam de internet.
-
-## Armazenamento e privacidade
-
-Os dados são guardados no armazenamento local do navegador, neste dispositivo. Não há conta, servidor ou sincronização entre dispositivos nesta versão. Recomenda-se exportar um backup JSON periodicamente.
-
-A versão mantém a chave `projetoGamerData` para aproveitar os dados já salvos nas versões anteriores. A preferência de paleta continua salva separadamente.
+As fichas mostram os resultados do The Game Awards registrados e as indicações de 2026 com links para as fontes oficiais. As indicações de 2026 aparecem como “Indicado” enquanto os vencedores não forem anunciados. Também é possível acrescentar, editar ou remover reconhecimentos na ficha de cada jogo.
 
 ## Tecnologias
 
 - HTML5
-- CSS3 e animações CSS
+- CSS3 com tokens semânticos de tema
 - JavaScript sem framework
-- `localStorage` e `FileReader` para persistência e backup
-- Imagens externas da Steam e Wikipédia para capas
+- `localStorage`, `FileReader` e assets públicos da Steam
