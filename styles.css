@@ -8431,3 +8431,495 @@ html[data-theme] .profile-hero > div:first-child {
     bottom: 12px;
   }
 }
+
+/* Mobile layout: keep every view inside the viewport and controls touch-friendly. */
+@media (max-width: 760px) {
+  html,
+  body {
+    width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+  }
+
+  body {
+    padding: 0 !important;
+  }
+
+  .workspace.visible {
+    display: block !important;
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  .sidebar {
+    position: sticky !important;
+    top: 0 !important;
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 8px max(10px, env(safe-area-inset-left)) !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 10px !important;
+    overflow: hidden !important;
+    z-index: 50 !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--gt-line) !important;
+  }
+
+  .sidebar-brand {
+    flex: 0 0 auto !important;
+    padding: 0 !important;
+  }
+
+  .sidebar-brand > div:last-child,
+  .sidebar-label,
+  .sidebar-bottom {
+    display: none !important;
+  }
+
+  .brand-mark {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .side-nav {
+    display: flex !important;
+    flex: 1 1 auto;
+    min-width: 0 !important;
+    gap: 5px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+
+  .side-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-item {
+    width: auto !important;
+    min-width: max-content;
+    min-height: 42px !important;
+    height: 42px !important;
+    flex: 0 0 auto !important;
+    gap: 7px !important;
+    padding: 0 10px !important;
+    font-size: 11px !important;
+  }
+
+  .nav-icon {
+    width: auto !important;
+    font-size: 15px !important;
+  }
+
+  .nav-count {
+    display: none !important;
+  }
+
+  .workspace-inner {
+    width: 100%;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 18px 14px calc(28px + env(safe-area-inset-bottom)) !important;
+  }
+
+  .workspace-top {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 14px !important;
+    padding-bottom: 17px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .top-heading,
+  .top-heading h1,
+  .top-heading p {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .top-heading h1 {
+    font-size: clamp(25px, 7vw, 32px) !important;
+  }
+
+  .top-right {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: stretch !important;
+    gap: 8px !important;
+  }
+
+  .top-right > .theme-control,
+  .top-right > .search-wrap,
+  .top-right > .control.primary {
+    grid-column: 1 / -1;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 44px !important;
+  }
+
+  .top-right > .search-wrap {
+    display: flex !important;
+  }
+
+  .top-right > .search-wrap .search {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .backup-menu {
+    grid-column: 2;
+    grid-row: 4;
+    justify-self: end;
+  }
+
+  .top-right > .control,
+  .top-right .control {
+    min-height: 44px !important;
+  }
+
+  .page-view,
+  .detail-view,
+  .section-heading,
+  .dash-columns,
+  .analytics-grid,
+  .profile-columns {
+    min-width: 0 !important;
+    max-width: 100%;
+  }
+
+  .section-heading {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(22px, 6vw, 28px) !important;
+  }
+
+  .library-tools {
+    width: 100% !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .select-control {
+    max-width: min(220px, calc(100vw - 100px));
+    min-height: 42px !important;
+  }
+
+  .filters {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    max-width: 100%;
+    overflow-x: auto !important;
+    padding: 2px 0 8px;
+    scrollbar-width: thin;
+    overscroll-behavior-x: contain;
+  }
+
+  .filters .filter {
+    min-height: 40px;
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .library-toolbar {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 5px !important;
+    line-height: 1.5;
+  }
+
+  .gamelist {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .game-card {
+    min-width: 0 !important;
+    overflow: hidden;
+  }
+
+  .card-cover {
+    height: clamp(150px, 51vw, 210px) !important;
+  }
+
+  .card-body {
+    min-width: 0;
+    padding: 10px !important;
+  }
+
+  .card-title {
+    min-height: 0 !important;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
+  }
+
+  .card-meta {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .card-quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .card-quick button {
+    min-height: 38px;
+    flex: 1 1 auto;
+  }
+
+  .gamelist.list-mode {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .gamelist.list-mode .game-card {
+    grid-template-columns: 52px minmax(0, 1fr) !important;
+  }
+
+  .gamelist.list-mode .card-cover {
+    width: 48px !important;
+    height: 64px !important;
+  }
+
+  .stat-grid,
+  .dash-columns,
+  .analytics-grid,
+  .profile-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+  }
+
+  .welcome-main,
+  .weekly-goal,
+  .backlog-hero,
+  .discovery-heading,
+  .profile-hero {
+    padding: 17px !important;
+  }
+
+  .home-actions {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px !important;
+  }
+
+  .home-actions .control {
+    width: 100%;
+    min-height: 44px !important;
+    height: auto !important;
+    padding: 9px !important;
+    white-space: normal;
+  }
+
+  .home-actions .control.primary {
+    grid-column: 1 / -1;
+  }
+
+  .detail-view {
+    padding: 0 !important;
+  }
+
+  .detail {
+    min-width: 0 !important;
+    padding: 13px !important;
+  }
+
+  .game-detail-hero {
+    grid-template-columns: 88px minmax(0, 1fr) !important;
+    min-height: 0 !important;
+    gap: 12px !important;
+    padding: 10px !important;
+  }
+
+  .cover-frame,
+  .cover-frame img {
+    width: 88px !important;
+    min-height: 132px !important;
+    max-height: 150px !important;
+  }
+
+  .game-heading {
+    min-width: 0;
+    padding: 4px 0 !important;
+  }
+
+  .game-heading h2,
+  .detail h2 {
+    font-size: clamp(18px, 5.5vw, 24px) !important;
+    overflow-wrap: anywhere;
+  }
+
+  .game-heading .pill {
+    align-self: flex-start;
+    max-width: 100%;
+  }
+
+  .detail .grid,
+  .date-grid,
+  .playthrough-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .info,
+  .date-field,
+  .award,
+  .progress {
+    min-width: 0;
+    padding: 9px !important;
+  }
+
+  .info strong,
+  .date-field,
+  .award,
+  .playthrough-card {
+    overflow-wrap: anywhere;
+  }
+
+  .actions {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 7px !important;
+  }
+
+  .actions .action {
+    min-height: 42px;
+    flex: 1 1 135px;
+    white-space: normal;
+  }
+
+  .back-button,
+  .control,
+  .filter,
+  .view-btn,
+  .detail-edit-button,
+  .gt-secondary-btn,
+  .gt-primary-btn {
+    min-height: 42px;
+  }
+
+  .hours-modal-backdrop {
+    align-items: flex-end !important;
+    padding: 10px !important;
+    padding-bottom: max(10px, env(safe-area-inset-bottom)) !important;
+  }
+
+  .hours-modal {
+    width: 100% !important;
+    max-width: 560px;
+    max-height: calc(100dvh - 20px);
+    overflow-y: auto;
+    padding: 18px !important;
+    border-radius: 16px !important;
+    overscroll-behavior: contain;
+  }
+
+  .gt-modal-grid,
+  .edit-form,
+  .gt-goal-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .gt-form-field.full,
+  .edit-field.full {
+    grid-column: auto !important;
+  }
+
+  .gt-form-field input,
+  .gt-form-field select,
+  .gt-form-field textarea,
+  .edit-form input,
+  .edit-form select,
+  .edit-form textarea {
+    min-height: 44px;
+    font-size: 16px !important;
+  }
+
+  .gt-form-field textarea,
+  .edit-form textarea {
+    min-height: 100px;
+  }
+
+  .profile-hero {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  .profile-genres > span {
+    grid-template-columns: 30px minmax(0, 1fr) 28px !important;
+  }
+
+  .discovery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .discovery-cover-link {
+    height: clamp(135px, 43vw, 185px) !important;
+  }
+
+  .discovery-card-body {
+    padding: 10px !important;
+  }
+
+  .discovery-card h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .gt-trailer-video,
+  .gt-cinematic-backdrop video,
+  .gt-cinematic-backdrop iframe {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .workspace-inner {
+    padding-inline: 10px !important;
+  }
+
+  .gamelist,
+  .stat-grid,
+  .dash-columns,
+  .analytics-grid,
+  .profile-columns,
+  .discovery-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .card-cover {
+    height: 210px !important;
+  }
+
+  .game-detail-hero {
+    grid-template-columns: 76px minmax(0, 1fr) !important;
+    gap: 9px !important;
+  }
+
+  .cover-frame,
+  .cover-frame img {
+    width: 76px !important;
+    min-height: 116px !important;
+    max-height: 132px !important;
+  }
+
+  .home-actions {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .home-actions .control.primary {
+    grid-column: auto;
+  }
+}
