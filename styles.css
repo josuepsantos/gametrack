@@ -7423,95 +7423,98 @@ html[data-theme] .theme-control {
 /* GameTrack editorial themes: shared semantic tokens for every screen. */
 html[data-theme="night"] {
   color-scheme: dark;
-  --gt-bg: #101114;
-  --gt-side: #17191d;
-  --gt-panel: #1b1c1f;
-  --gt-panel2: #25272b;
-  --gt-line: #3a3e44;
-  --gt-text: #e8e9eb;
-  --gt-muted: #a0a2a5;
-  --gt-accent: #c49a62;
-  --gt-accent2: #d6b77f;
-  --gt-accent-soft: #c49a621d;
-  --gt-gold: #c49a62;
-  --gt-gold2: #d6b77f;
-  --gt-blue: #aeb4bc;
-  --gt-green: #8aaf91;
-  --gt-red: #d89083;
-  --gt-orange: #c49a62;
-  --gt-accent-glow: #c49a6235;
-  --gt-panel-deep: #101114;
-  --bg: #101114;
-  --wine: #17191d;
-  --wine2: #101114;
-  --panel: #1b1c1f;
-  --text: #e8e9eb;
-  --muted: #a0a2a5;
-  --line: #3a3e44;
-  --gold: #c49a62;
-  --soft: #25272b;
+  --gt-bg: #0e1012;
+  --gt-side: #14171b;
+  --gt-panel: #191d21;
+  --gt-panel2: #24292e;
+  --gt-line: #373e44;
+  --gt-text: #e8ebed;
+  --gt-muted: #a0a8ae;
+  --gt-accent: #b7c0c8;
+  --gt-accent2: #e0e5e9;
+  --gt-accent-soft: #b7c0c81c;
+  --gt-gold: #aeb7bf;
+  --gt-gold2: #d7dde2;
+  --gt-blue: #a9bac8;
+  --gt-green: #a4b4aa;
+  --gt-red: #d29696;
+  --gt-orange: #b8b2a9;
+  --gt-accent-glow: #b7c0c82b;
+  --gt-panel-deep: #090b0d;
+  --bg: #0e1012;
+  --wine: #191d21;
+  --wine2: #14171b;
+  --panel: #24292e;
+  --text: #e8ebed;
+  --muted: #a0a8ae;
+  --line: #373e44;
+  --coral: #b7c0c8;
+  --gold: #aeb7bf;
+  --soft: #24292e;
 }
 
 html[data-theme="light"] {
   color-scheme: light;
-  --gt-bg: #f3efe7;
-  --gt-side: #e8e1d6;
-  --gt-panel: #faf8f3;
-  --gt-panel2: #e8e1d6;
-  --gt-line: #d2c8ba;
+  --gt-bg: #f4f1eb;
+  --gt-side: #eae5dc;
+  --gt-panel: #fcfaf6;
+  --gt-panel2: #f0ece4;
+  --gt-line: #d6cec1;
   --gt-text: #27241f;
-  --gt-muted: #625b53;
-  --gt-accent: #8c7868;
-  --gt-accent2: #6e5b4c;
-  --gt-accent-soft: #8c78681a;
-  --gt-gold: #8c7868;
-  --gt-gold2: #6e5b4c;
-  --gt-blue: #8c7868;
+  --gt-muted: #655f57;
+  --gt-accent: #786650;
+  --gt-accent2: #604e3e;
+  --gt-accent-soft: #7866501a;
+  --gt-gold: #786650;
+  --gt-gold2: #604e3e;
+  --gt-blue: #6b7480;
   --gt-green: #657a68;
   --gt-red: #955f58;
-  --gt-orange: #8c7868;
-  --gt-accent-glow: #8c786833;
-  --gt-panel-deep: #e8e1d6;
-  --bg: #f3efe7;
-  --wine: #faf8f3;
-  --wine2: #e8e1d6;
-  --panel: #faf8f3;
+  --gt-orange: #846b50;
+  --gt-accent-glow: #7866502b;
+  --gt-panel-deep: #eae5dc;
+  --bg: #f4f1eb;
+  --wine: #fcfaf6;
+  --wine2: #eae5dc;
+  --panel: #fcfaf6;
   --text: #27241f;
-  --muted: #625b53;
-  --line: #d2c8ba;
-  --gold: #8c7868;
-  --soft: #e8e1d6;
+  --muted: #655f57;
+  --line: #d6cec1;
+  --coral: #786650;
+  --gold: #786650;
+  --soft: #f0ece4;
 }
 
 html[data-theme="day"] {
   color-scheme: light;
-  --gt-bg: #e5ded2;
-  --gt-side: #d7cabb;
-  --gt-panel: #f0eadf;
-  --gt-panel2: #d7cabb;
-  --gt-line: #b9aa98;
-  --gt-text: #292722;
-  --gt-muted: #61594f;
-  --gt-accent: #887b6d;
-  --gt-accent2: #746454;
-  --gt-accent-soft: #887b6d1b;
-  --gt-gold: #887b6d;
-  --gt-gold2: #746454;
-  --gt-blue: #887b6d;
-  --gt-green: #667563;
-  --gt-red: #945f55;
-  --gt-orange: #887b6d;
-  --gt-accent-glow: #887b6d35;
-  --gt-panel-deep: #d7cabb;
-  --bg: #e5ded2;
-  --wine: #f0eadf;
-  --wine2: #d7cabb;
-  --panel: #f0eadf;
-  --text: #292722;
-  --muted: #61594f;
-  --line: #b9aa98;
-  --gold: #887b6d;
-  --soft: #d7cabb;
+  --gt-bg: #e4eaee;
+  --gt-side: #d5dde3;
+  --gt-panel: #f3f6f7;
+  --gt-panel2: #dfe6ea;
+  --gt-line: #c0ccd3;
+  --gt-text: #26323a;
+  --gt-muted: #596873;
+  --gt-accent: #596f7e;
+  --gt-accent2: #435967;
+  --gt-accent-soft: #596f7e1c;
+  --gt-gold: #596f7e;
+  --gt-gold2: #435967;
+  --gt-blue: #52768d;
+  --gt-green: #547260;
+  --gt-red: #925f63;
+  --gt-orange: #8a694e;
+  --gt-accent-glow: #596f7e2b;
+  --gt-panel-deep: #d5dde3;
+  --bg: #e4eaee;
+  --wine: #f3f6f7;
+  --wine2: #d5dde3;
+  --panel: #f3f6f7;
+  --text: #26323a;
+  --muted: #596873;
+  --line: #c0ccd3;
+  --coral: #596f7e;
+  --gold: #596f7e;
+  --soft: #dfe6ea;
 }
 
 html[data-theme],
@@ -7666,6 +7669,14 @@ html[data-theme="day"] .gt-primary-btn,
 html[data-theme="day"] .action:not(.alt),
 html[data-theme="day"] .gt-award-save {
   color: #fff !important;
+}
+
+html[data-theme="night"] .control.primary,
+html[data-theme="night"] .gt-primary-btn,
+html[data-theme="night"] .action:not(.alt),
+html[data-theme="night"] .gt-award-save,
+html[data-theme="night"] .brand-mark {
+  color: #171a1d !important;
 }
 
 html[data-theme] .nav-item.active,
